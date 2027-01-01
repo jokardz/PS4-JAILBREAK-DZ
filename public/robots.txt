@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jokardz.github.io/PS4-JAILBREAK-DZ/sitemap.xml
+Sitemap: https://jokardz.github.io/PS4-JAILBREAK-DZ/ps4-dz-sitemap.xml

@@ -69,23 +69,55 @@ function loadGoldHENVer() {
 }
 
 function isGoldHENVersionAllowed(version) {
-    var fw = getPs4FwVersion();
+    var rawFw = getPs4FwVersion();
+
+    if (rawFw === null || rawFw === undefined ||
+        String(rawFw).trim() === "" ||
+        !Object.prototype.hasOwnProperty.call(GOLDHEN_VERSIONS, version)) {
+        return false;
+    }
+
+    var fw = Number(rawFw);
+
+    if (!isFinite(fw) || fw < 5.05 || fw > 14.05) {
+        return false;
+    }
 
     if (fw >= 14.05) {
-        return version === GOLDHEN_DEFAULT || version === 'GHv2.4b18.13' || version === 'GHv2.4b18.14' || version === 'GHv2.4b19';
+        return version === 'GHv2.4b19.3';
     }
 
-    // Firmware > 13.00: Only default and v18.12 are allowed
-    if (fw > 13.00) {
-        return version === GOLDHEN_DEFAULT || version === 'GHv2.4b18.12' || version === 'GHv2.4b18.13' || version === 'GHv2.4b18.14' || version === 'GHv2.4b19';
+    if (fw >= 14.04) {
+        return version === 'GHv2.4b19' ||
+               version === 'GHv2.4b19.3';
     }
 
-    // 6.xx support (not 6.72) starts at goldhen_v2.4b19.bin
-    if (fw >= 6.00 && fw <= 6.70){
-        return version === GOLDHEN_DEFAULT || version === 'GHv2.4b19';
+    if (fw >= 14.02) {
+        return version === 'GHv2.4b18.14' ||
+               version === 'GHv2.4b19' ||
+               version === 'GHv2.4b19.3';
     }
 
-    // Default fallback for supported lower firmwares
+    if (fw >= 14.00) {
+        return version === 'GHv2.4b18.13' ||
+               version === 'GHv2.4b18.14' ||
+               version === 'GHv2.4b19' ||
+               version === 'GHv2.4b19.3';
+    }
+
+    if (fw >= 13.02) {
+        return version === 'GHv2.4b18.12' ||
+               version === 'GHv2.4b18.13' ||
+               version === 'GHv2.4b18.14' ||
+               version === 'GHv2.4b19' ||
+               version === 'GHv2.4b19.3';
+    }
+
+    if (fw >= 6.00 && fw <= 6.70) {
+        return version === 'GHv2.4b19' ||
+               version === 'GHv2.4b19.3';
+    }
+
     return true;
 }
 

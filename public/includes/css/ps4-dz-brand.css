@@ -78,3 +78,41 @@ body {
     text-align: center !important;
     margin-left: 7px !important;
 }
+/* PS4 DZ - SVG navigation icons */
+#tools-tab::before,
+#homebrew-tab::before,
+#linux-tab::before,
+#advanced-tab::before,
+#custom-tab::before {
+    content: "" !important;
+    display: inline-block !important;
+    width: 25px !important;
+    height: 25px !important;
+    margin-left: 8px !important;
+    vertical-align: middle !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+}
+
+#tools-tab::before {
+    background-image: url("../assets/icons/ps4dz-tools.svg") !important;
+}
+
+#homebrew-tab::before {
+    background-image: url("../assets/icons/ps4dz-apps.svg") !important;
+}
+
+#linux-tab::before {
+    background-image: url("../assets/icons/ps4dz-linux.svg") !important;
+}
+
+#advanced-tab::before {
+    background-image: url("../assets/icons/ps4dz-advanced.svg") !important;
+}
+
+#custom-tab::before {
+    background-image: url("../assets/icons/ps4dz-custom.svg") !important;
+}

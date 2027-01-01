@@ -57,8 +57,13 @@ function setGoldHENVer(value) {
 
 function loadGoldHENVer() {
     var goldHenVer = storage.getString('GHVer', GOLDHEN_DEFAULT);
-    // Fall back to default if stored value is no longer valid
-    if (!GOLDHEN_VERSIONS[goldHenVer]) goldHenVer = GOLDHEN_DEFAULT;
+
+    // Validate the saved version against the detected firmware.
+    if (!GOLDHEN_VERSIONS[goldHenVer] || !isGoldHENVersionAllowed(goldHenVer)) {
+        goldHenVer = GOLDHEN_DEFAULT;
+        storage.set('GHVer', goldHenVer);
+    }
+
     var goldHenRadio = document.querySelector('input[name="goldhen"][value="' + goldHenVer + '"]');
     if (goldHenRadio) goldHenRadio.checked = true;
 }

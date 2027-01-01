@@ -311,3 +311,101 @@ body {
         transition: none !important;
     }
 }
+
+/* ==========================================
+   PS4 DZ - 3D PAYLOAD CATEGORY ICON CARDS
+   ========================================== */
+
+#default-tab {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    padding: 12px !important;
+    margin: 0 !important;
+    border: none !important;
+}
+
+#default-tab > li {
+    flex: 1 1 100px !important;
+    min-width: 85px !important;
+    margin: 0 !important;
+}
+
+#default-tab > li > button {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 9px !important;
+    width: 100% !important;
+    min-height: 105px !important;
+    padding: 12px 5px !important;
+    border: 1px solid rgba(0,205,255,0.55) !important;
+    border-bottom: 4px solid #087dbb !important;
+    border-radius: 12px !important;
+    background:
+        linear-gradient(145deg, #1b4268 0%, #102944 48%, #07172d 100%) !important;
+    color: #e9f8ff !important;
+    font-size: 13px !important;
+    font-weight: bold !important;
+    letter-spacing: 0.4px !important;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.8) !important;
+    box-shadow:
+        inset 0 2px 0 rgba(255,255,255,0.16),
+        inset 0 -5px 10px rgba(0,0,0,0.25),
+        0 5px 0 #04101f,
+        0 9px 15px rgba(0,0,0,0.45),
+        0 0 10px rgba(0,150,255,0.12) !important;
+    transition: transform 180ms ease, box-shadow 180ms ease !important;
+}
+
+/* Large 3D category icons */
+#default-tab > li > button::before {
+    display: block !important;
+    width: 43px !important;
+    height: 43px !important;
+    margin: 0 !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+    border: none !important;
+    border-radius: 0 !important;
+    transform: translateZ(12px) !important;
+}
+
+/* Selected category */
+#default-tab > li > button[aria-selected="true"] {
+    background:
+        linear-gradient(145deg, #087fc1 0%, #07518b 55%, #062c55 100%) !important;
+    border-color: #50e5ff !important;
+    border-bottom-color: #00d9ff !important;
+    color: #ffffff !important;
+    box-shadow:
+        inset 0 2px 0 rgba(255,255,255,0.25),
+        0 0 12px rgba(0,190,255,0.45),
+        0 5px 0 #02315a,
+        0 9px 18px rgba(0,0,0,0.45) !important;
+}
+
+/* Physical press effect */
+#default-tab > li > button:active {
+    transform: translateY(3px) !important;
+    border-bottom-width: 1px !important;
+    box-shadow:
+        inset 0 4px 9px rgba(0,0,0,0.4),
+        0 1px 2px rgba(0,0,0,0.4) !important;
+}
+
+/* Keep category names readable */
+#default-tab > li > button {
+    white-space: normal !important;
+    text-align: center !important;
+}
+
+/* Payload navigation container */
+#payloadsSection .tabs {
+    background: transparent !important;
+    border: none !important;
+}

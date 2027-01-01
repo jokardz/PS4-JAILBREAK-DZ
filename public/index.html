@@ -1,49 +1,70 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PS4 JAILBREAK DZ</title>
+    <meta name="theme-color" content="#080f1d">
+    <title>PS4 JAILBREAK DZ | فحص التوافق</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
     <header class="header">
+        <div class="brand-mark">PS4</div>
+        <p class="eyebrow">منصة معلومات وتوافق مستقلة</p>
         <h1>PS4 JAILBREAK DZ</h1>
-        <p>منصة أدوات وتوافق PlayStation 4</p>
+        <p class="subtitle">اختر إصدار نظام جهازك لمعرفة المسارات العامة المنشورة وحالة التوافق.</p>
     </header>
 
     <main class="container">
-        <section class="card">
-            <h2>اختر إصدار نظام PS4</h2>
+        <section class="card" aria-labelledby="checker-title">
+            <div class="section-heading">
+                <span class="step">01</span>
+                <div>
+                    <h2 id="checker-title">فحص إصدار النظام</h2>
+                    <p>اختر رقم النظام كما يظهر في معلومات جهاز PS4.</p>
+                </div>
+            </div>
 
+            <label for="firmware">إصدار النظام (Firmware)</label>
             <select id="firmware">
-                <option value="">اختر إصدار جهازك</option>
+                <option value="">جارٍ تحميل قائمة الإصدارات...</option>
             </select>
 
-            <button id="startJailbreak">
-                START JAILBREAK
-            </button>
+            <button id="checkCompatibility" type="button">فحص التوافق</button>
 
-            <div id="result" role="status" aria-live="polite">
-                اختر إصدار النظام للتحقق من التوافق.
+            <div id="result" class="result" role="status" aria-live="polite">
+                اختر إصدار جهازك ثم اضغط «فحص التوافق».
             </div>
         </section>
 
-        <section class="info">
-            <h3>معلومات المنصة</h3>
-            <p>دعم إصدارات متعددة من 9.00 إلى 14.00.</p>
-            <p>حالة التوافق تخضع للتحقق التقني لكل إصدار.</p>
-            <p>لا يتم تشغيل أي استغلال قبل التأكد من توافقه.</p>
+        <section class="notice" aria-labelledby="notice-title">
+            <h2 id="notice-title">مهم قبل المتابعة</h2>
+            <p>هذه الصفحة تفحص معلومات التوافق فقط؛ لا تشغّل Exploit أو Payload ولا تعدّل نظام الجهاز تلقائيًا. توفر مسار عام لإصدار معيّن لا يضمن نجاح كل استضافة أو كل جهاز.</p>
+            <p>لا يمكن لصفحة ويب عادية قراءة إصدار Firmware من جهاز PS4 بشكل موثوق؛ اختر الإصدار يدويًا من: الإعدادات ← النظام ← معلومات النظام.</p>
+        </section>
+
+        <section class="info-grid" aria-label="معلومات المنصة">
+            <article class="info-card">
+                <h3>إصدارات متعددة</h3>
+                <p>قائمة موسّعة بالإصدارات المنشورة في جدول التوافق المرجعي.</p>
+            </article>
+            <article class="info-card">
+                <h3>تصنيف واضح</h3>
+                <p>تمييز المسارات المستقرة عن التجريبية أو التي تحتاج شروطًا خاصة.</p>
+            </article>
+            <article class="info-card">
+                <h3>مصادر مرجعية</h3>
+                <p>يمكن فتح جدول التوافق الأصلي لمراجعة تفاصيل كل إصدار.</p>
+            </article>
         </section>
     </main>
 
     <footer>
-        PS4 JAILBREAK DZ © 2026
+        <p>PS4 JAILBREAK DZ © 2027</p>
+        <p class="footer-note">مشروع مستقل، غير تابع لشركة Sony Interactive Entertainment.</p>
     </footer>
 
     <script src="js/firmwares.js"></script>
     <script src="js/app.js"></script>
-
 </body>
 </html>

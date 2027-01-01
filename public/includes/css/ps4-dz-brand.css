@@ -1,0 +1,80 @@
+/* PS4 JAILBREAK DZ - Clean PS4 Compatible Design */
+
+body {
+    background-color: #050b19 !important;
+    color: #ffffff !important;
+}
+
+#ps4-dz-wallpaper-layer {
+    display: block !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    opacity: 0.55 !important;
+    z-index: 0 !important;
+    pointer-events: none !important;
+}
+
+.mainContainer {
+    position: relative !important;
+    z-index: 1 !important;
+    background: transparent !important;
+}
+
+#initial-screen,
+#exploit-main-screen {
+    background: transparent !important;
+}
+
+#choosejb-initial,
+#exploit-status-panel,
+#payloadsSection,
+#about-popup,
+#settings-popup,
+#theme-popup {
+    background-color: rgba(5,18,42,0.90) !important;
+    border: 1px solid #008fd5 !important;
+    border-radius: 14px !important;
+}
+
+#ps-logo-container {
+    border: 1px solid #00c9ff !important;
+}
+
+#exploitRun {
+    background-color: #006bff !important;
+    border: 1px solid #00d9ff !important;
+}
+
+#PS4FW,
+#exploitChainLabel {
+    color: #48dfff !important;
+}
+
+#default-tab button {
+    color: #d8efff !important;
+}
+
+#tools-tab::before { content: "T"; }
+#homebrew-tab::before { content: "A"; }
+#linux-tab::before { content: "L"; }
+#advanced-tab::before { content: "X"; }
+#custom-tab::before { content: "C"; }
+
+#tools-tab::before,
+#homebrew-tab::before,
+#linux-tab::before,
+#advanced-tab::before,
+#custom-tab::before {
+    display: inline-block !important;
+    border: 1px solid #00d9ff !important;
+    color: #00d9ff !important;
+    border-radius: 50% !important;
+    width: 25px !important;
+    height: 25px !important;
+    line-height: 25px !important;
+    text-align: center !important;
+    margin-left: 7px !important;
+}

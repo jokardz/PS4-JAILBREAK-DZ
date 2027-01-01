@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jokardz.github.io/PS4-JAILBREAK-DZ/sitemap.xml
